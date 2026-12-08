@@ -31,3 +31,10 @@ p2{
     background-position: center;
     background-repeat: no-repeat;
 }
+@media (max-width: 600px) {
+  h1 { font-size: 28px; }
+  p2 { font-size: 18px; color: #8ab4f8; background: rgba(0, 0, 0, 0.7); padding: 8px; border-radius: 8px; }
+  #spin-btn { width: 90%; max-width: 300px; font-size: 20px; padding: 12px; }
+  #skin-img { max-width: 85%; height: auto; }
+  .hero { background-size: contain; }
+}
