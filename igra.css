@@ -1,0 +1,33 @@
+body {
+}
+h1{
+
+    font-family: 'Courier New', Courier, monospace;
+
+    font-size: px65;
+
+    color: brown;
+   
+}
+p2{
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: px34;
+
+    color: blue;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("IMG_20261207_195501.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

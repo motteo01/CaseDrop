@@ -1,0 +1,65 @@
+body {
+
+
+}
+
+h1
+{
+    font-family: 'Courier New', Courier, monospace;
+
+    font-size: 65px;
+
+    color: rgb(255, 0, 0);
+
+}
+
+h2
+{
+    font-family: 'Courier New', Courier, monospace;
+
+    font-size: 65px;
+
+    color: red;
+}
+
+p1 
+{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    font-size: 32px;
+
+    color: blueviolet;
+}
+
+
+form
+{
+    font-family: 'Courier New', Courier, monospace;
+
+    font-size: 32px;
+    
+}
+input{
+    font-size: 25px;
+}
+
+button{
+    font-size: 23px;
+}
+p2{
+    color: blue;
+}
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("IMG_20261207_195501.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    ]
